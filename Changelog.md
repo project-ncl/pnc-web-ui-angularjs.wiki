@@ -4,12 +4,12 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
 ## [master] - unreleased
-### Added
-- [NCL-5249] Milestone/Release table in Artifact detail page
-- [NCL-6401] Link to Gerrit from SCM detail page
+empty for now
 
-### Changed
-- [NCL-4406, NCL-4405] PNC Web UI AngularJS is migrated from https://github.com/project-ncl/pnc/ to https://github.com/project-ncl/pnc-web-ui-angularjs/
+
+## [1.1.2] - 2021-11-23
+### Fixed
+- [NCL-6832] Fixed build metrics for SYSTEM_ERROR builds
 
 
 # Previous Changes
