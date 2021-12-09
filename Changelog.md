@@ -12,6 +12,20 @@ empty for now
 - [NCL-6832] Fixed build metrics for SYSTEM_ERROR builds
 
 
+## [1.1.1] - 2021-11-18
+### Fixed
+- [NCL-6832] Fixed RH-SSO warnings
+
+### Added
+- [NCL-6699] Add links to builds in the milestone results page
+
+## [1.1.0] - 2021-07-27
+
+### Added
+- Show Brew Pull Active in build detail page
+- [NCL-6652] - Display Package URL information in the Artifacts details
+
+
 # Previous Changes
 To see previous changes, see the original repository [Changelog](https://github.com/project-ncl/pnc/wiki/Changelog)
 
