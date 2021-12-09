@@ -23,7 +23,7 @@ empty for now
 
 ### Added
 - Show Brew Pull Active in build detail page
-- [NCL-6652] - Display Package URL information in the Artifacts details
+- [NCL-6652] Display Package URL information in the Artifacts details
 
 
 # Previous Changes
