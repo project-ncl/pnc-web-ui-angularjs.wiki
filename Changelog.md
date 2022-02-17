@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - [NCL-6909] Add alignment preference support
 - Highlighted warning about temporary builds being deleted automatically (just warning, the temporary builds functionality is NOT changed)
 - [NCL-6935] Add new metric data to UI for Sealing
+- [NCL-6939] Display Alignment Preference on Build detail page
 
 ### Fixed
 - [NCL-6883] Fix missing default rebuild mode
