@@ -5,6 +5,9 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [master] - unreleased
 ### Added
+
+## [1.1.3] - 2022-02-21
+### Added
 - [NCL-6839] Add build type filter for build config list
 - Highlighted warning about temporary builds being deleted automatically (just warning, the temporary builds functionality is NOT changed)
 - [NCL-6935] Add new metric data to UI for Sealing
