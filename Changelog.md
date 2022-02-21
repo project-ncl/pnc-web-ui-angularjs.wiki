@@ -5,8 +5,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [master] - unreleased
 ### Added
+- NCL-6941 Improve Temporary Build labels and tooltips
 
-## [1.1.3] - 2022-02-21
+## [1.1.3] - 2022-02-21 
+_(This release was not deployed to the production as it was replaced by the next release directly)_
 ### Added
 - [NCL-6839] Add build type filter for build config list
 - Highlighted warning about temporary builds being deleted automatically (just warning, the temporary builds functionality is NOT changed)
