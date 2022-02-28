@@ -5,7 +5,14 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [master] - unreleased
 ### Added
-- NCL-6941 Improve Temporary Build labels and tooltips
+
+
+## [1.1.4] - 2022-02-28 
+### Added
+- [NCL-6941] Improve Temporary Build labels and tooltips
+
+### Fixed
+- [NCL-6794] Fix blocking status for failed SCM creation
 
 ## [1.1.3] - 2022-02-21 
 _(This release was not deployed to the production as it was replaced by the next release directly)_
